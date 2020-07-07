@@ -9,7 +9,7 @@
 * Bindu Gadiparthi -49
 * Harinireddy Anumandla -03
 * Rajeshwari Sai Aishwarya Pupppala -35
-* koushik reddy sama -42
+* koushik Eeddy Sama -42
 * Sai Prasad Raju -07
 ## Objective:
 The target of this undertaking is to actualize the distinctive grouping models on the given datasets and picture the outcomes.
