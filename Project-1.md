@@ -49,9 +49,27 @@ Here first we have imported all the required libraries and explored the data, ne
 
 Next dropped the Summary, Daily Summary, Formatted Date, and Loud cover from the data(which are less relevant).
 
+![image](https://user-images.githubusercontent.com/60243183/86754706-181fc880-c00f-11ea-9e5a-881a9e7f43a1.png)
 
+### Building a Linear Regression Model
 
+![image](https://user-images.githubusercontent.com/60243183/86754910-3d143b80-c00f-11ea-90b7-77cdf50c8cd0.png)
 
+### Model Implementation
+
+![image](https://user-images.githubusercontent.com/60243183/86755029-52896580-c00f-11ea-8138-6f360021a96e.png)
+
+![image](https://user-images.githubusercontent.com/60243183/86755107-62a14500-c00f-11ea-84dc-15245bf85eb1.png)
+
+### Output:
+
+![image](https://user-images.githubusercontent.com/60243183/86755222-78af0580-c00f-11ea-80c9-ff109a9195ff.png)
+
+![image](https://user-images.githubusercontent.com/60243183/86755289-86648b00-c00f-11ea-9bcb-a1f763f8feea.png)
+
+![image](https://user-images.githubusercontent.com/60243183/86755376-99775b00-c00f-11ea-9b22-e64ed10d1dcb.png)
+
+![image](https://user-images.githubusercontent.com/60243183/86755431-a3995980-c00f-11ea-928a-8a82a74b5391.png)
 
 
 
