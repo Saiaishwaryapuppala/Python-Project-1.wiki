@@ -39,7 +39,15 @@ At first we are clearing the data set removing all the nulls if present. Then fo
 ![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-1-python/Q-2-Aishwarya/Documentation/Output3.jpeg)
 
 
+## Task 3
 
+Predicted the Temperature values using the remaining features like Humidity, Apparent Temperature, we have implemented the Linear Regression model to predict Temperature
+
+Here first we have imported all the required libraries and explored the data, next we have checked null values and replaced null values with rain.
+
+![image](https://user-images.githubusercontent.com/60243183/86754456-e6a6fd00-c00e-11ea-9dc7-cebd2459655c.png)
+
+Next dropped the Summary, Daily Summary, Formatted Date, and Loud cover from the data(which are less relevant).
 
 
 
