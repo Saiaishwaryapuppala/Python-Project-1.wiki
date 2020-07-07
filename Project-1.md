@@ -1,5 +1,30 @@
 
 
+# PROJECT 1 
+TEAM – 5
+## INTRODUCTION
+### Python group project with the below team:
+Bindu Gadiparthi -49
+Harinireddy Anumandla -03
+Aishwarya -35
+koushik reddy sama -42
+Sai Prasad Raju -07
+## Objective:
+The target of this undertaking is to actualize the distinctive grouping models on the given datasets and picture the outcomes.
+## Approaches/Methods:
+Both directed and solo strategies are associated with the methodologies of the project.
+## Workflow:
+In this project, we will examine the dataset which contains 492 fakes out of 284,807 exchanges. Our target of this undertaking is to fit the dataset into any of our AI models (Random Forest classifiers, Logistic Regression, Decision Tree , and Naive Baye) so as to anticipate correctly while managing the exceptionally uneven dataset. 
+Our subsequent stage is to manage the lopsided issue. We will utilize the over-inspecting strategy (SMOTE) to resample the dataset to make the quantities of cheats and typical exchanges even. 
+The last advance is to think about the AI techniques and we found that Logistic Regression restored the most elevated AUC score.
+## TASK 1:
+### CODE:
+* Input code:
+Imported all the libraries and loaded the dataset using pandas. Considering a fraction of data to reduce computational time we reshaped the dataset and plotted it and the number of fraud and non fraud transactions are printed. Using correlation matrix plotted the heatmap and then we found the accuracy and the classifaction report is printed.
+
+
+
+
 ## Task 2
 
 #  Applying K-means  and clustering on the data set
