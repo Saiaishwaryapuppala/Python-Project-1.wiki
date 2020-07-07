@@ -140,4 +140,8 @@ Now we print the data which is assigned as an object.
 
 Here we are printing the column values count with value and its total percentage.
 
+![image](https://user-images.githubusercontent.com/60243183/86802794-5d5ded80-c043-11ea-85a0-af85393694b5.png)
+
+We are assigning the true value to the dataset.
+
 
