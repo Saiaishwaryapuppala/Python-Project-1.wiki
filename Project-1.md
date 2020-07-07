@@ -1,14 +1,16 @@
 
 
 # PROJECT 1 
-TEAM – 5
-## INTRODUCTION
+# TEAM – 5
+
+## INTRODUCTION:
+
 ### Python group project with the below team:
-Bindu Gadiparthi -49
-Harinireddy Anumandla -03
-Aishwarya -35
-koushik reddy sama -42
-Sai Prasad Raju -07
+* Bindu Gadiparthi -49
+* Harinireddy Anumandla -03
+* Rajeshwari Sai Aishwarya Pupppala -35
+* koushik reddy sama -42
+* Sai Prasad Raju -07
 ## Objective:
 The target of this undertaking is to actualize the distinctive grouping models on the given datasets and picture the outcomes.
 ## Approaches/Methods:
@@ -21,9 +23,13 @@ The last advance is to think about the AI techniques and we found that Logistic 
 ### CODE:
 * Input code:
 Imported all the libraries and loaded the dataset using pandas. Considering a fraction of data to reduce computational time we reshaped the dataset and plotted it and the number of fraud and non fraud transactions are printed. Using correlation matrix plotted the heatmap and then we found the accuracy and the classifaction report is printed.
-
-
-
+![](https://user-images.githubusercontent.com/66789332/86803592-bf1a5980-c03b-11ea-99f0-5aa63aafcf9a.png)
+* Output:
+![](https://user-images.githubusercontent.com/66789332/86803596-bfb2f000-c03b-11ea-9bb0-8536bb5e31a6.png)
+## Visualising the number of transactions for each class.
+![](https://user-images.githubusercontent.com/66789332/86803600-c04b8680-c03b-11ea-8e51-c6c3cbc2d467.png)
+* The unbalanced would influence the precision of ordering the minor gathering since there was almost no information in the minor gathering. Thus, we chose to manage the unbalanced information by resampling the informational collection. The way toward taking care of unbalanced information included arbitrarily dropping out various occasions in the significant gathering and randomizing the two gatherings together to get another informational collection to prepare with. The outcome turned out with very positive scores.
+![](https://user-images.githubusercontent.com/66789332/86803598-bfb2f000-c03b-11ea-89cf-82afa436b040.png)
 
 ## Task 2
 
