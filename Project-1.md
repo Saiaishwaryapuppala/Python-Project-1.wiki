@@ -71,6 +71,7 @@ Next dropped the Summary, Daily Summary, Formatted Date, and Loud cover from the
 
 ![image](https://user-images.githubusercontent.com/60243183/86755431-a3995980-c00f-11ea-928a-8a82a74b5391.png)
 
+![image](https://user-images.githubusercontent.com/60243183/86755702-d4798e80-c00f-11ea-94da-f28088be7f95.png)
 
 
 
