@@ -221,4 +221,10 @@ Now split the data into train and test values using these ranking.
 
 ![image](https://user-images.githubusercontent.com/60243183/87096760-8502b080-c211-11ea-9f88-2283a16b93a8.png)
 
+Now we depict the data into a pie chart with churners and remainers.
 
+![image](https://user-images.githubusercontent.com/60243183/87096892-d4e17780-c211-11ea-8838-788c6965aaa0.png)
+
+Now performing classifaction algorithm called KNN and depicting the slightly increasing graph with score and range.
+
+![image](https://user-images.githubusercontent.com/60243183/87096914-e460c080-c211-11ea-8ed2-bb973fcc10b1.png)
