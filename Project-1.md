@@ -225,6 +225,37 @@ Now we depict the data into a pie chart with churners and remainers.
 
 ![image](https://user-images.githubusercontent.com/60243183/87096892-d4e17780-c211-11ea-8838-788c6965aaa0.png)
 
-Now performing classifaction algorithm called KNN and depicting the slightly increasing graph with score and range.
+Now performing a classification algorithm called KNN and depicting the slightly increasing graph with score and range.
 
 ![image](https://user-images.githubusercontent.com/60243183/87096914-e460c080-c211-11ea-8ed2-bb973fcc10b1.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096945-00646200-c212-11ea-84d5-37e943eb4f5a.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096969-0fe3ab00-c212-11ea-8f20-2b3dd0e4a556.png)
+
+Now the accuracy of the data is performed with 2 blocks with the accuracy and the values. 
+
+![image](https://user-images.githubusercontent.com/60243183/87097002-1ffb8a80-c212-11ea-8d87-b2693785ec8e.png)
+
+Now SVM algorithm with grid search with performing training data as true values.
+
+![image](https://user-images.githubusercontent.com/60243183/87097031-2ee23d00-c212-11ea-957d-a892ca08ab52.png)
+
+Now the accuracy of SVM is performed and the values are shown.
+
+![image](https://user-images.githubusercontent.com/60243183/87097052-3efa1c80-c212-11ea-9531-8ec60c9d3d7b.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87097084-576a3700-c212-11ea-823a-bdfcf1708404.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87097097-63ee8f80-c212-11ea-8399-831a5e3bd6b5.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87097110-6f41bb00-c212-11ea-9758-c204bec4c8b4.png)
+
+Now the values of precision and support are displayed and the values are shown.
+
+![image](https://user-images.githubusercontent.com/60243183/87097141-82548b00-c212-11ea-8548-04de8d13e90b.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87097157-8bddf300-c212-11ea-96cd-18ffb046dcdb.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87097174-94cec480-c212-11ea-9d71-4012b5c8a050.png)
+
