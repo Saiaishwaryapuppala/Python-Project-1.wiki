@@ -175,4 +175,50 @@ Here we are printing the column values count with value and its total percentage
 
 We are assigning the true value to the dataset.
 
+![image](https://user-images.githubusercontent.com/60243183/87096309-88496c80-c210-11ea-9f71-6aa87d5cb77e.png)
+
+Now we are visualizing the existing data with churn values and depicting the churn and remaining values in a pie chart.
+
+![image](https://user-images.githubusercontent.com/60243183/87096385-ae6f0c80-c210-11ea-846b-5ba68b9789a5.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096405-bd55bf00-c210-11ea-9a68-02be72c956a9.png)
+
+Now we apply the correlation features for monthly charges and total and tenure and displaying the values in a grid format with different colors shown.
+
+![image](https://user-images.githubusercontent.com/60243183/87096439-d65e7000-c210-11ea-9797-0637c66716af.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096460-e413f580-c210-11ea-914a-d7da156635b5.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096479-f0984e00-c210-11ea-8ffb-fdad87942fb6.png)
+
+Now we are performing the analysis of the total charge and replacing the in-place value with 1 and displaying them in the form of table values.
+
+![image](https://user-images.githubusercontent.com/60243183/87096511-01e15a80-c211-11ea-9881-8e8e2c037051.png)
+
+![image](https://user-images.githubusercontent.com/60243183/87096563-1faebf80-c211-11ea-92bd-5d98b4df0796.png)
+
+Now we perform analysis on different constraints and performing the data correlation.
+
+![image](https://user-images.githubusercontent.com/60243183/87096591-2f2e0880-c211-11ea-9aab-fd2c2db913a0.png)
+
+Now are performing the drop columns dataset in the telecom file.
+
+![image](https://user-images.githubusercontent.com/60243183/87096618-3e14bb00-c211-11ea-8f2e-f7fb60d8911e.png)
+
+Now we normalize the data and perform the analysis using gender and columns.
+
+![image](https://user-images.githubusercontent.com/60243183/87096666-508ef480-c211-11ea-8482-d5fb2be56b7f.png)
+
+Now analysis of different methods by selection process is made.
+
+![image](https://user-images.githubusercontent.com/60243183/87096692-5dabe380-c211-11ea-83b8-77d777336e98.png)
+
+Now we splitting the data with these values with columns and ranking.
+
+![image](https://user-images.githubusercontent.com/60243183/87096737-787e5800-c211-11ea-8729-14e5d39ebce8.png)
+
+Now split the data into train and test values using these ranking.
+
+![image](https://user-images.githubusercontent.com/60243183/87096760-8502b080-c211-11ea-9f88-2283a16b93a8.png)
+
 
