@@ -93,6 +93,55 @@ Adding Embedded Layer
 
 ![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Q2/Documentation/Output%204.PNG)
 
+Task 3
+
+The main objective of this task is to implement image classification with the CNN model for the given datasets. We have imported all the required libraries ad natural images dataset. Then we made the count of the total categories in the dataset.
+
+![image](https://user-images.githubusercontent.com/60243183/89111347-c6f2d100-d422-11ea-96fd-8af23b6518ff.png)
+
+Next, we have plotted the dataset.
+
+![image](https://user-images.githubusercontent.com/60243183/89111361-e853bd00-d422-11ea-81e0-ace772872146.png)
+
+Then we have read the data in the sets and converted them into NumPy arrays. Also shuffled the data.
+
+![image](https://user-images.githubusercontent.com/60243183/89111369-015c6e00-d423-11ea-8d59-fd714695c830.png)
+ 
+Now we have encoded the class names and converted the categorical values. Then we split the data into train and test.
+
+![image](https://user-images.githubusercontent.com/60243183/89111376-11744d80-d423-11ea-88eb-ed3b19efbd88.png)
+ 
+Here we have implemented the model.
+ 
+![image](https://user-images.githubusercontent.com/60243183/89111387-22bd5a00-d423-11ea-886e-123ec5cc6160.png)
+
+Next, we have compiled the model.
+ 
+![image](https://user-images.githubusercontent.com/60243183/89111391-2c46c200-d423-11ea-9c88-0039875d0758.png)
+
+Then we have saved the model as image classifier h5 and calculated accuracy.
+
+![image](https://user-images.githubusercontent.com/60243183/89111396-3799ed80-d423-11ea-8311-14ebd9727a55.png)
+
+We have predicted model here
+
+![image](https://user-images.githubusercontent.com/60243183/89111401-500a0800-d423-11ea-871a-4cf0b41154c9.png)
+
+![image](https://user-images.githubusercontent.com/60243183/89111408-631cd800-d423-11ea-80b0-c53b5df73c94.png)
+ 
+Next, we have implemented a model with scaling. 
+
+![image](https://user-images.githubusercontent.com/60243183/89111419-8051a680-d423-11ea-9ef5-2a0cd8856c28.png)
+
+We calculated accuracy and then we made a prediction. Here accuracy increased to 88.
+ 
+![image](https://user-images.githubusercontent.com/60243183/89111426-95c6d080-d423-11ea-9357-4ecd54b42a5b.png)
+
+Predicted image clarity has been increased 
+ 
+![image](https://user-images.githubusercontent.com/60243183/89111450-daeb0280-d423-11ea-985f-ae99e02d8599.png)
+
+In this task, we have observed that the accuracy increased with scaling than without scaling.
 
 
 
