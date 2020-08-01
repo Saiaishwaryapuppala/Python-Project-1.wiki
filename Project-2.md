@@ -93,7 +93,7 @@ Adding Embedded Layer
 
 ![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Q2/Documentation/Output%204.PNG)
 
-Task 3
+## Task 3
 
 The main objective of this task is to implement image classification with the CNN model for the given datasets. We have imported all the required libraries ad natural images dataset. Then we made the count of the total categories in the dataset.
 
