@@ -144,6 +144,40 @@ Predicted image clarity has been increased
 
 In this task, we have observed that the accuracy increased with scaling than without scaling.
 
+Task 4:
+
+The purpose  of  this  question  is  to  learn  about  text  generation.  Use New York Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines
+
+a.Pass a sample headline or word to the model and predict the generated headline
+
+Code Explanation : 
+
+Imported the required libraries
+
+Load the dataset of New York headlines
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture2.PNG)
+
+The Dataset is Preprocessed, By performing Text cleaning which includes Removing of punctuation and Lower Casting all the words in the dataset.
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture3.PNG)
+
+Next we need to tokenize the data, which can be used to obtain the tokens and their index. So that every text document in the dataset is converted into sequence of tokens.
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture4.PNG)
+
+We need to pad the Sequence of Tokens such that all the sequences are in the same size.
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture5.PNG)
+
+Create the Sequential Model and Layers are created and The model is trained with data
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture6.PNG)
+
+The Function generate_txt is used to predict the next word based on the input words.We have first tokenized the seed text, pad the sequences and pass it into the trained model to get predicted word.
+
+![](https://github.com/Saiaishwaryapuppala/Python-Project-1/blob/master/Module-2-python/Task4/Documentation/Capture8.PNG)
+
 
 
 
