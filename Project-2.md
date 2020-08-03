@@ -144,9 +144,9 @@ Predicted image clarity has been increased
 
 In this task, we have observed that the accuracy increased with scaling than without scaling.
 
-Task 4:
+### Task 4:
 
-The purpose  of  this  question  is  to  learn  about  text  generation.  Use New York Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines
+**The purpose  of  this  question  is  to  learn  about  text  generation.  Use New York Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines**
 
 a.Pass a sample headline or word to the model and predict the generated headline
 
